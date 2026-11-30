@@ -1,10 +1,10 @@
 {
   "product": "voxa-panel",
-  "version": "0.2.7",
-  "url": "voxa_panel-0.2.7.enc",
+  "version": "0.2.8",
+  "url": "voxa_panel-0.2.8.enc",
   "size": 6623232,
-  "sha256": "fe00b57f49e514936a9877737d8b0c73e4eac6afbe9cc074cdd984d8b90c0460",
-  "iv": "3e8417362037b9c9d48fe053296856fa",
-  "sig": "MEUCIH7iibqtCvdfNedYS2GldMVJFVpZ2XEklbcLwfWjxzbmAiEA6fOr4IsJkbdFSQY0AxTYxaT9fttMv8h10mByt+wUcrs=",
-  "notes": "New: search your recipes"
+  "sha256": "7b7fbf29409732f6a126f586b817b1e0457c98ef861685d097e2c6b675d703cc",
+  "iv": "249fc89309890e05e49704adadfe9e8f",
+  "sig": "MEUCIQDdnDT1tMfscbWa72QjF94Lo47hxXIqqiQqY5w3j39t2AIgdlS8zQSTUoIit/+3J2CNgcR/Z3zeP5qDFYAsPiKTWRA=",
+  "notes": "New: Hot, Cold and Favorites cards"
 }

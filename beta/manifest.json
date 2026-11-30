@@ -1,0 +1,10 @@
+{
+  "product": "voxa-panel",
+  "version": "0.2.7",
+  "url": "voxa_panel-0.2.7.enc",
+  "size": 6623232,
+  "sha256": "fe00b57f49e514936a9877737d8b0c73e4eac6afbe9cc074cdd984d8b90c0460",
+  "iv": "3e8417362037b9c9d48fe053296856fa",
+  "sig": "MEUCIH7iibqtCvdfNedYS2GldMVJFVpZ2XEklbcLwfWjxzbmAiEA6fOr4IsJkbdFSQY0AxTYxaT9fttMv8h10mByt+wUcrs=",
+  "notes": "New: search your recipes"
+}
